@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@remotion/cli": "^4.0.546",
-    "remotion": "^4.0.546"
+    "remotion": "^4.0.548"
   },
   "devDependencies": {
     "@types/react": "^19.3.0",
